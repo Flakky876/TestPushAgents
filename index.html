@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Брюнетка — продажа катеров и лодок</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Брюнетка</a>
+      <nav class="nav" id="nav">
+        <a href="#catalog" class="nav__link">Каталог</a>
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#contact" class="nav__link">Контакты</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero__overlay"></div>
+    <video class="hero__video" autoplay muted loop playsinline poster="фото/photo_1_2026-05-05_17-51-19.jpg">
+      <source src="видео/AQNWYxLnZm2a4ZxatHR23MyTOvZoGwtVJDaybmv2QfEwnvWYinWuwJtdhlBx4J7.mp4" type="video/mp4" />
+    </video>
+    <div class="container hero__content">
+      <h1 class="hero__title">Надёжные катера и лодки</h1>
+      <p class="hero__subtitle">Продажа, сервис и обслуживание в Москве и области</p>
+      <a href="#catalog" class="btn btn--primary">Смотреть каталог</a>
+    </div>
+  </section>
+
+  <section class="section" id="catalog">
+    <div class="container">
+      <h2 class="section__title">Каталог</h2>
+      <div class="catalog__controls">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="катер">Катера</button>
+        <button class="filter-btn" data-filter="лодка">Лодки</button>
+        <button class="filter-btn" data-filter="яхта">Яхты</button>
+      </div>
+      <div class="catalog" id="catalogGrid"></div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="about">
+    <div class="container">
+      <h2 class="section__title">О нас</h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>Компания «Брюнетка» — ваш надёжный партнёр в мире водного транспорта. Мы помогаем подобрать, купить и обслуживать катера, лодки и яхты с 2015 года.</p>
+          <ul class="about__list">
+            <li><i class="fas fa-check-circle"></i> Только проверенные бренды</li>
+            <li><i class="fas fa-check-circle"></i> Гарантия на все суда</li>
+            <li><i class="fas fa-check-circle"></i> Помощь в оформлении документов</li>
+            <li><i class="fas fa-check-circle"></i> Доставка по всей России</li>
+            <li><i class="fas fa-check-circle"></i> Сервисное обслуживание</li>
+          </ul>
+        </div>
+        <div class="about__video">
+          <video controls playsinline poster="фото/photo_2_2026-05-05_17-51-19.jpg">
+            <source src="видео/AQNNnbCou5lU4eA0qeNemVsnC416Dqr6wjCvkJe3rEyfcuR22gAvqPzxA_TGq_2.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section__title">Контакты</h2>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Водная, 15</p>
+          <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+          <p><i class="fas fa-envelope"></i> info@brunetka-boats.ru</p>
+          <p><i class="fas fa-clock"></i> Пн–Сб: 10:00–20:00</p>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <input type="text" placeholder="Ваше имя" required />
+          <input type="tel" placeholder="Телефон" required />
+          <textarea placeholder="Сообщение" rows="4"></textarea>
+          <button type="submit" class="btn btn--primary">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 Брюнетка. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="productModal">
+    <div class="modal__backdrop"></div>
+    <div class="modal__body">
+      <button class="modal__close" id="modalClose">&times;</button>
+      <div class="modal__content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
